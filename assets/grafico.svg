@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3ead8"/>
+<text x="30" y="40" font-family="monospace" font-size="20" fill="#3b2d1e">ARA 950 — o que cabe na mochila (estimativas)</text>
+<text x="30" y="64" font-family="monospace" font-size="13" fill="#6b5636">Celular médio · RAM disponível estimada 5.6 GB · tarefa conversa · modelos fictícios</text>
+<text x="30" y="107" font-family="monospace" font-size="13" fill="#3b2d1e">Bolinha 0,5B</text>
+<rect x="190" y="92" width="68.6" height="20" rx="4" fill="#4c7a3f"/>
+<text x="266.6" y="107" font-family="monospace" font-size="12" fill="#3b2d1e">0.93 GB · Q8</text>
+<text x="30" y="147" font-family="monospace" font-size="13" fill="#3b2d1e">Formiga 1,5B</text>
+<rect x="190" y="132" width="109.4" height="20" rx="4" fill="#4c7a3f"/>
+<text x="307.4" y="147" font-family="monospace" font-size="12" fill="#3b2d1e">1.49 GB · Q5</text>
+<text x="30" y="187" font-family="monospace" font-size="13" fill="#3b2d1e">Pipoca 1B</text>
+<rect x="190" y="172" width="111.3" height="20" rx="4" fill="#4c7a3f"/>
+<text x="309.3" y="187" font-family="monospace" font-size="12" fill="#3b2d1e">1.51 GB · Q8</text>
+<text x="30" y="227" font-family="monospace" font-size="13" fill="#3b2d1e">Mochila 3B</text>
+<rect x="190" y="212" width="193.0" height="20" rx="4" fill="#4c7a3f"/>
+<text x="391.0" y="227" font-family="monospace" font-size="12" fill="#3b2d1e">2.62 GB · Q5</text>
+<text x="30" y="267" font-family="monospace" font-size="13" fill="#3b2d1e">Trilha 4B</text>
+<rect x="190" y="252" width="209.0" height="20" rx="4" fill="#4c7a3f"/>
+<text x="407.0" y="267" font-family="monospace" font-size="12" fill="#3b2d1e">2.84 GB · Q4</text>
+<text x="30" y="307" font-family="monospace" font-size="13" fill="#3b2d1e">Expedição 8B</text>
+<rect x="190" y="292" width="312.6" height="20" rx="4" fill="#4c7a3f"/>
+<text x="510.6" y="307" font-family="monospace" font-size="12" fill="#3b2d1e">4.25 GB · Q3</text>
+<text x="30" y="347" font-family="monospace" font-size="13" fill="#3b2d1e">Acampamento 7B</text>
+<rect x="190" y="332" width="346.3" height="20" rx="4" fill="#4c7a3f"/>
+<text x="544.3" y="347" font-family="monospace" font-size="12" fill="#3b2d1e">4.70 GB · Q4</text>
+<text x="30" y="387" font-family="monospace" font-size="13" fill="#3b2d1e">Montanha 14B</text>
+<rect x="190" y="372" width="527.8" height="20" rx="4" fill="#b04a32"/>
+<text x="725.8" y="387" font-family="monospace" font-size="12" fill="#3b2d1e">7.17 GB · não cabe nem no menor</text>
+<line x1="602.4" y1="80" x2="602.4" y2="412" stroke="#8a5a1e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="608.4" y="80" font-family="monospace" font-size="12" fill="#8a5a1e">RAM disponível 5.6 GB</text>
+<text x="30" y="440" font-family="monospace" font-size="11" fill="#6b5636">Estimativas grosseiras com modelos fictícios — nada é baixado ou executado.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="36" fill="#e9dfc9"/>
+  <!-- alça de mão -->
+  <path d="M88 52 a32 26 0 0 1 64 0" fill="none" stroke="#5d4630" stroke-width="11"/>
+  <!-- alças de ombro -->
+  <path d="M46 78 q-22 60 0 118" fill="none" stroke="#6d5138" stroke-width="11"/>
+  <path d="M194 78 q22 60 0 118" fill="none" stroke="#6d5138" stroke-width="11"/>
+  <!-- corpo da mochila -->
+  <path d="M52 196 L52 104 a68 56 0 0 1 136 0 L188 196 q0 14 -14 14 L66 210 q-14 0 -14 -14 Z"
+        fill="#7a5c33" stroke="#43301c" stroke-width="4"/>
+  <!-- zíper de cima -->
+  <path d="M72 84 a56 40 0 0 1 96 0" fill="none" stroke="#2e2013" stroke-width="4" stroke-dasharray="6 5"/>
+  <rect x="162" y="78" width="10" height="18" rx="3" fill="#c9a227" stroke="#7c6114" stroke-width="2" transform="rotate(16 167 87)"/>
+  <!-- etiqueta da marca -->
+  <g transform="rotate(-2 120 104)">
+    <rect x="84" y="94" width="72" height="20" fill="#f6ecd2" stroke="#8a6a35" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="120" y="109" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#3b2d1e">ARA·950</text>
+  </g>
+  <!-- bolsos costurados -->
+  <g fill="#8a6a3c" stroke="#43301c" stroke-width="3">
+    <rect x="66" y="126" width="48" height="44" rx="8"/>
+    <rect x="126" y="126" width="48" height="44" rx="8"/>
+  </g>
+  <g fill="none" stroke="#e8d9b0" stroke-width="2" stroke-dasharray="4 3">
+    <rect x="71" y="131" width="38" height="34" rx="6"/>
+    <rect x="131" y="131" width="38" height="34" rx="6"/>
+  </g>
+  <!-- etiquetas de peso -->
+  <g font-family="monospace" font-size="10" fill="#4a3a20">
+    <g transform="rotate(-3 90 152)">
+      <rect x="70" y="142" width="42" height="18" rx="3" fill="#fdf6df" stroke="#a5813f" stroke-width="1.5"/>
+      <circle cx="76" cy="151" r="2.6" fill="#e9dfc9" stroke="#a5813f"/>
+      <text x="93" y="155" text-anchor="middle">1,9 GB</text>
+    </g>
+    <g transform="rotate(2 150 152)">
+      <rect x="130" y="142" width="42" height="18" rx="3" fill="#fdf6df" stroke="#a5813f" stroke-width="1.5"/>
+      <circle cx="136" cy="151" r="2.6" fill="#e9dfc9" stroke="#a5813f"/>
+      <text x="153" y="155" text-anchor="middle">tok/s</text>
+    </g>
+  </g>
+  <!-- bolso frontal -->
+  <rect x="84" y="180" width="72" height="24" rx="9" fill="#6d5138" stroke="#43301c" stroke-width="3"/>
+  <rect x="89" y="184" width="62" height="16" rx="6" fill="none" stroke="#e8d9b0" stroke-width="2" stroke-dasharray="4 3"/>
+</svg>
